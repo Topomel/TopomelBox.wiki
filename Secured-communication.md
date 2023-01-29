@@ -1,0 +1,1 @@
+Using high-strength encryption to encrypt data end-to-end, users can safely transmit sensitive data.
