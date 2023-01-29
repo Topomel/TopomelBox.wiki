@@ -1,0 +1,1 @@
+Abandoning the complex and bulky user interface and operation interaction, the user interface has been redesigned by adopting the design concept of “light and minimalist”.
